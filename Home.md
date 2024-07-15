@@ -4,7 +4,7 @@ This will be a sandbox dungeon crawler game where the players have free reign to
 
 # House Rules
 * We are currently running B/X For this setting (Basic and Expert manuals for the original dnd)
-There will be encumbrance
+* There will be encumbrance
 * Gold as XP will be the way to level up your character. (No milestone leveling)
 * You have to sell the valuables you have found in the dungeon in order for it to count as XP.
 * Creature as class is going to be default for the session (see ⁠faq)
