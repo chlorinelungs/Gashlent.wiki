@@ -1,19 +1,44 @@
 These are the current playable classes (some are B/X original, with minor changes), others are newly added and created for this setting. 
 
 # Blood Knight
+D8 HD
 Knights of a kingdom lost to time, pushing forward out of pure spite and hatred.
 
-## 
+### Blood Boil
+As a action you can roll a scaling HD roll (starting at d6) to do the same amount of damage to your target and to yourself on your next turn. 
+
+### Growing Rage
+At level 15 you gain +2 on damage rolls when your current HP is 1/4 of your total HP
 
 # Clerics
 
 # Fighter 
 
+### Bloody Strike
+Using a HD roll (starting at d4) you can increase the amount of attacks on your next turn
+
+### Multiple Hits
+Starting at level 15 you gain 1 extra attack per 5 levels (no more than 4) 
+
 # Magic-user
 
 # Paladin
+HD 10
+
+### Lay on Hands
+Once per day you can heal a PC 2 hit points (per level of experience gained). 
+#### Bloody Lay on Hands
+1d8 of HP can bump this up to 4 hit points.
+
+## Honorly Gaunt
+Paladins have a -5' to movement when in combat
+
+## Generocity (OPTIONAL)
+10% of Gold gained is donated to helping the town
 
 # Thieves
+
+# Android
 
 # Dwarves
 
