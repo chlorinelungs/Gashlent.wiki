@@ -1,7 +1,8 @@
 These are the current playable classes (some are B/X original, with minor changes), others are newly added and created for this setting. 
 
 # Blood Knight
-D8 HD
+HD d8 
+
 Knights of a kingdom lost to time, pushing forward out of pure spite and hatred.
 
 ### Blood Boil
@@ -23,7 +24,10 @@ Starting at level 15 you gain 1 extra attack per 5 levels (no more than 4)
 # Magic-user
 
 # Paladin
-HD 10
+HD d10
+
+## Oath
+All paladins must have an oath that they hold onto religiously. If they break this oath all of their powers will be gone and they will become the Fighter class.
 
 ### Lay on Hands
 Once per day you can heal a PC 2 hit points (per level of experience gained). 
@@ -39,7 +43,7 @@ Paladins have a -5' to movement when in combat
 # Thieves
 
 # Android
-HD D8
+HD d8
 
 ## Finger Missles
 Androids can use Magic Missle at level 1 once per day. They must wait one additional turn before this affect takes place
