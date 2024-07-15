@@ -1,1 +1,1 @@
-Welcome to the DND-OSR-SETTING wiki!
+# The World of Gashlent
