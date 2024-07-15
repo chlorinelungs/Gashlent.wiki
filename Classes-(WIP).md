@@ -23,6 +23,15 @@ Starting at level 15 you gain 1 extra attack per 5 levels (no more than 4)
 
 # Magic-user
 
+## Strained Magic
+Magic-Users can use spells above what they can currently cast for a increaseing hit die roll
+
+| Spell Level Above | Dice Roll|
+|-------------------|----------|
+| 1                 | 1d4      |
+| 2                 | 1d6      |
+| 3                 | 1d8      |
+
 # Paladin
 HD d10
 
