@@ -26,6 +26,12 @@ Referencing your character's HD (Hit Die) roll for your total starting health
 
 ## Character Equipment
 
-Roll (3d6) x 10 for your starting gold, then look at the "Weapons and Equipment" in the Expert handbook
+Roll (3d6) x 10 for your starting gold, then look at the "Weapons and Equipment" in the Expert handbook 
+Daggers are 1d4
+One handed weapons/bows are 1d6
+Two handed weapons are 1d10 (Except for quarterstaffs, which are 1d8)
 
-## Find AC and Saving Throws
+## Find Bonuses/Penalties, AC, and Saving Throws
+After buying your equipment, Find the Bonuses and Penalties Due to Abilities putting your bonuses/penalties into the required sections, your AC being on the armor your purchased, and Saving throws
+
+## After all of that you can name your character!
