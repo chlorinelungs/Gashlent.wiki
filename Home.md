@@ -12,4 +12,4 @@ There will be encumbrance
 # Mechanics
 
 ## Blood
-Any class can use magic using blood, however you will have to roll hit dice going up with each spell level you want to cast (Ex cantrips are 1d4 of damage, level 1 are 1d6, etc.)  Magic-users have unique rules for this mechanic.
+Any class can use magic using blood, however you will have to roll hit dice going up with each spell level you want to cast (Ex cantrips are 1d4 of damage, level 1 are 1d6, etc.) Each Class has a unique relationship to this mechanic (detailed in the class section)
