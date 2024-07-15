@@ -1,1 +1,0 @@
-These are the current playable classes (some are B/X original, with minor changes), others are newly added and created for this setting. 
