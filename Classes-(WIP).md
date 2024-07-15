@@ -14,6 +14,7 @@ At level 15 you gain +2 on damage rolls when your current HP is 1/4 of your tota
 # Clerics
 
 # Fighter 
+HD d8 
 
 ### Bloody Strike
 Using a HD roll (starting at d4) you can increase the amount of attacks on your next turn
