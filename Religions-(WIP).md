@@ -1,4 +1,4 @@
-The gods looked down into the ball of clay with a longing thicker than slime.They decided together to shape the world, putting parts of themselves into each of their children and the world around them until there was nothing left of them turning back into the star dust they were formed .
+The gods looked down into the ball of clay with a longing thicker than slime. They decided together to shape the world, putting parts of themselves into each of their children and the world around them until there was nothing left of them turning back into the star dust they were formed .
 
 # Pistis The God of Blood and Bonds
 
