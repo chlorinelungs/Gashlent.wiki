@@ -39,6 +39,13 @@ Paladins have a -5' to movement when in combat
 # Thieves
 
 # Android
+HD D8
+
+## Finger Missles
+Androids can use Magic Missle at level 1 once per day. They must wait one additional turn before this affect takes place
+
+## Unbreaking Will
+Stay Standing when pushed passed 0 HP. Movement halved only having either move or action on that turn before going into the Dying State
 
 # Dwarves
 
