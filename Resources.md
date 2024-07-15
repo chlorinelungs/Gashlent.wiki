@@ -6,4 +6,4 @@ These are the B/X core rule books we will be using for this setting!
 [DND Expert Rules](https://www.americanroads.us/DandD/DnD_Expert_Rules_Cook.pdf)
 
 # Character Sheets
-[Character Sheet Zip Files](https://drive.google.com/drive/folders/1jw0YmofhF2iNu-ff1SL6hTicYtrAhGu9)
+[Character Sheet Zip Files](https://www.paulsgameblog.com/wp-content/uploads/2011/08/CharacterSheets.zip)
