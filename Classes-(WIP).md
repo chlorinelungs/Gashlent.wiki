@@ -88,3 +88,11 @@ Using HD 7d4 you can expand this to 10ft
 On your turn you gain an additional attack (1d4)
 
 # Halfings
+
+# Orcs
+HD d8
+
+### Infravision
+Orcs have the ability to see in the dark with infravision up to 60’
+
+
