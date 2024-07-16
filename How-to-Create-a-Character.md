@@ -20,7 +20,7 @@ These have their own dedicated pdfs in the same zip folder
 
 Using 3d6, roll for 6 stats for each ability score.
 
-Referencing your character's HD (Hit Die) roll for your total starting health
+Referencing your character's HD (Hit Die) roll for your total starting health (Found in "The Encounter" Section)
 
 (If you have unusable stats across the board, you can reroll those stats)
 
