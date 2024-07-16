@@ -77,6 +77,8 @@ Stay Standing when pushed passed 0 HP. Androids dont go prone when in the Dying 
 
 # Gnoll
 
+HD d4
+
 ### Leadership
 At level 7 Players in a 5ft radius of you gain advantage on attack rolls
 #### Sacrifces
