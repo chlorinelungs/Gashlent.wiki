@@ -100,12 +100,22 @@ Dwarves have the ability to see in the dark with infravision up to 60’
 
 # Gnoll
 
-HD d4
+HD d6
 
 ### Leadership
 At level 7 Players in a 5ft radius of you gain advantage on attack rolls
 #### Sacrifces
 Using HD 7d4 you can expand this to 10ft
+
+### Bite
+On your turn you gain an additional attack (1d4)
+
+# Goblin
+
+HD d4
+
+### Lockpicker
+Goblins have a better time picking locks than other creatures (Rolls on lock picking is +1)
 
 ### Bite
 On your turn you gain an additional attack (1d4)
@@ -130,4 +140,20 @@ HD d6
 
 ### Flight
 Kenku can fly 10ft once per day
+
+### Lycanthropy
+HD d8
+
+### Transform
+
+Lycanthropy can transform as an action, losing their armor due to it getting in the way of the transformation (defaulting to 9 AC). When in this form, damage is by 1/4 from all sources except for magic weapons which deal full damage. Damage deal a +1
+
+# Vampire
+HD d6
+
+### Blood Sucker
+When in 5f of a Creature, It can steal 2 HP when using a attack roll
+
+### Charming
+On a attack roll, you can try and charm a creature
 
