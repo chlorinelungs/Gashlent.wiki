@@ -125,3 +125,9 @@ Orcs have the ability to see in the dark with infravision up to 60’
 ### Sun Burn
 When standing in sunlight, Orcs take a d6 of damage
 
+# Kenku
+HD d6
+
+### Flight
+At level 7 you can fly 10ft once per day
+
