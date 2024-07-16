@@ -31,7 +31,7 @@ Starting at level 15 you gain 1 extra attack per 5 levels (no more than 4)
 
 HD d4
 
-## Strained Magic
+### Strained Magic
 Magic-Users can use spells above what they can currently cast for a increaseing hit die roll
 
 | Spell Level Above | Dice Roll|
@@ -65,14 +65,24 @@ HD d4
 # Android
 HD d8
 
-## Finger Missles
+### Finger Missles
 Androids can use Magic Missle at level 1 once per day. They must wait one additional turn before this affect takes place
 
-## Unbreaking Will
+### Unbreaking Will
 Stay Standing when pushed passed 0 HP. Androids dont go prone when in the Dying State
 
 # Dwarves
 
 # Elves
+
+# Gnoll
+
+### Leadership
+At level 7 Players in a 5ft radius of you gain advantage on attack rolls
+#### Sacrifces
+Using HD 7d4 you can expand this to 10ft
+
+### Bite
+On your turn you gain an additional attack (1d4)
 
 # Halfings
