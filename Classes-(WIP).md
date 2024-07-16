@@ -18,6 +18,15 @@ HD d6
 ### Force Undead
 Gain advantage on next roll for increasing d6 HD rolls
 
+### Strained Magic
+Magic-Users can use spells above what they can currently cast for a increaseing hit die roll
+
+| Spell Level Above | Dice Roll|
+|-------------------|----------|
+| 1                 | 1d4      |
+| 2                 | 1d6      |
+| 3                 | 1d8      |
+
 # Fighter 
 HD d8 
 
