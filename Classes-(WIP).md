@@ -129,5 +129,5 @@ When standing in sunlight, Orcs take a d6 of damage
 HD d6
 
 ### Flight
-At level 7 you can fly 10ft once per day
+Kenku can fly 10ft once per day
 
