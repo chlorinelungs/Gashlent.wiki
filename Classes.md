@@ -62,7 +62,7 @@ Once per day you can heal a PC 2 hit points (per level of experience gained).
 1d8 of HP can bump this up to 4 hit points.
 
 ## Honorly Gaunt
-Paladins have a -5' to movement when in combat
+Paladins have a -5ft to movement when in combat
 
 ## Generocity (OPTIONAL)
 10% of Gold gained is donated to helping the town
@@ -152,8 +152,10 @@ Lycanthropy can transform as an action, losing their armor due to it getting in 
 HD d6
 
 ### Blood Sucker
-When in 5f of a Creature, It can steal 2 HP when using a attack roll
+When in 5ft of a Creature, It can steal 1d4 HP when using a attack roll
 
 ### Charming
-On a attack roll, you can try and charm a creature
+As an action, you can cast charm a creature.
 
+### Sun Burn
+When standing in sunlight, Vampires take a d6 of damage
