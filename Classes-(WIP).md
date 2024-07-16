@@ -13,6 +13,9 @@ At level 15 you gain +2 on damage rolls when your current HP is 1/4 of your tota
 
 # Clerics
 
+### Force Undead
+Gain advantage on next roll for increasing d6 HD rolls
+
 # Fighter 
 HD d8 
 
