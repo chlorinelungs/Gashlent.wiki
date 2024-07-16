@@ -13,6 +13,8 @@ At level 15 you gain +2 on damage rolls when your current HP is 1/4 of your tota
 
 # Clerics
 
+HD d6
+
 ### Force Undead
 Gain advantage on next roll for increasing d6 HD rolls
 
@@ -27,6 +29,8 @@ Starting at level 15 you gain 1 extra attack per 5 levels (no more than 4)
 
 # Magic-user
 
+HD d4
+
 ## Strained Magic
 Magic-Users can use spells above what they can currently cast for a increaseing hit die roll
 
@@ -37,6 +41,7 @@ Magic-Users can use spells above what they can currently cast for a increaseing 
 | 3                 | 1d8      |
 
 # Paladin
+
 HD d10
 
 ## Oath
@@ -55,6 +60,8 @@ Paladins have a -5' to movement when in combat
 
 # Thieves
 
+HD d4
+
 # Android
 HD d8
 
@@ -62,7 +69,7 @@ HD d8
 Androids can use Magic Missle at level 1 once per day. They must wait one additional turn before this affect takes place
 
 ## Unbreaking Will
-Stay Standing when pushed passed 0 HP. Movement halved only having either move or action on that turn before going into the Dying State
+Stay Standing when pushed passed 0 HP. Androids dont go prone when in the Dying State
 
 # Dwarves
 
