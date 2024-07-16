@@ -95,4 +95,6 @@ HD d8
 ### Infravision
 Orcs have the ability to see in the dark with infravision up to 60’
 
+### Sun Burn
+When standing in sunlight, Orcs take a d6 of damage
 
