@@ -71,6 +71,9 @@ Paladins have a -5' to movement when in combat
 
 HD d4
 
+### Bloody hands
+HD roll for rerolling any thief related checks with disadvantage
+
 # Android
 HD d8
 
@@ -81,8 +84,19 @@ Androids can use Magic Missle at level 1 once per day. They must wait one additi
 Stay Standing when pushed passed 0 HP. Androids dont go prone when in the Dying State
 
 # Dwarves
+HD d8
+
+#### Blood Condition
+HD roll to reroll saving throws with disadvantage
+
+### Infravision
+Dwarves have the ability to see in the dark with infravision up to 60’
 
 # Elves
+HD d6
+
+### Infravision
+Dwarves have the ability to see in the dark with infravision up to 60’
 
 # Gnoll
 
@@ -97,6 +111,10 @@ Using HD 7d4 you can expand this to 10ft
 On your turn you gain an additional attack (1d4)
 
 # Halfings
+HD d6
+
+#### Blood Condition
+HD roll to reroll saving throws with disadvantage
 
 # Orcs
 HD d8
