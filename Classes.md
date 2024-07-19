@@ -141,7 +141,7 @@ HD d6
 ### Flight
 Kenku can fly 10ft once per day
 
-## Lycanthropy
+# Lycanthropy
 HD d8
 
 ### Transform
