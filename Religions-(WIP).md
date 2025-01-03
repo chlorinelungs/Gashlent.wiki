@@ -1,5 +1,8 @@
 The gods looked down into the ball of clay with a longing thicker than slime. They decided together to shape the world, putting parts of themselves into each of their children and the world around them until there was nothing left of them turning back into the star dust they were formed .
 
+## Orion The God of Stone and Death
+He was the first to focus on creating the world around the clay and one of the first to cast the curse of mortality to the clay people.
+
 ## Pistis The God of Blood and Bonds
 
 The first god to create life and gave each some of his own blood to fill them with magic. He also gave them community and love to bring them closer together.
@@ -11,9 +14,6 @@ They were the first to push the gift of creativity into the minds of the clay. W
 ## Damon The Goddess of Animals and Fertility
 
 She gave her people of clay the ability to reproduce and share cognitzion to the offspring. She was also the first to create nonhumanoid creatures into the world.
-
-## Orion The God of Stone and Death
-He was the first to focus on creating the world around the clay and one of the first to cast the curse of mortality to the clay people.
 
 ## Iris The Goddess of Dyes and Food
 Iris knew of Damon's plan of creation and as lovers she helped give her life color and provided food for her clay people.
