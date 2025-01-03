@@ -1,4 +1,4 @@
-These are the current playable classes (some are B/X original, with minor changes), others are newly added and created for this setting. 
+These are all the current playable classes you can choose from. Some are B/X original, with minor changes, while others are newly added and created for this setting. 
 
 # Blood Knight
 HD d8 
