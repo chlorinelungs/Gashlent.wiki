@@ -110,6 +110,16 @@ Using HD 7d4 you can expand this to 10ft
 ### Bite
 On your turn you gain an additional attack (1d4)
 
+# Doppleganger
+
+HD d4
+
+### Disguise
+Can use disguised self once per day for 5 turns
+
+### Happy Birthday! (Surprise Attack)
+Gains advantage of surprise attacks (+1)
+
 # Goblin
 
 HD d4
@@ -119,6 +129,7 @@ Goblins have a better time picking locks than other creatures (Rolls on lock pic
 
 ### Bite
 On your turn you gain an additional attack (1d4)
+
 
 # Halfings
 HD d6
