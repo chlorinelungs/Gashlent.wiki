@@ -16,6 +16,12 @@ At level 15 you gain +2 on damage rolls when your current HP is 1/4 of your tota
 ## Required Skill: Wisdom 13
 HD d6
 
+| Level | Skeletons | Zombies | Ghouls | Wights | Wraiths | 
+|-------|-----------| --------|--------|--------|---------|
+| 1     | 15%       | 10%     | 20%    | 20%    |         |
+| 2     | 20%       | 15%     | 25%    |        |         |
+| 3     | 25%       | 20%     | 30%    |        |         |
+
 ### Force Undead
 Gain advantage on next roll for increasing d6 HD rolls
 
