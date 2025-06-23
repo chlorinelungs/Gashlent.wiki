@@ -76,6 +76,12 @@ HD d4
 ### Bloody hands
 HD roll for rerolling any thief related checks with disadvantage
 
+| Level | Locks | Find/Remove Traps | Pick Pockets | Move Silently | Climb | Hide in Shadows | Hear Noise
+|-------|-------| ------------------|--------------|---------------|-------|-----------------|----------|
+| 1     | 15%   | 10%               | 20%          | 20%           | 87%   | 10%             | 1-2      |
+| 2     | 20%   | 15%               | 25%          | 25%           | 88%   | 15%             | 1-2      |
+| 3     | 25%   | 20%               | 30%          | 30%           | 89%   | 20%             | 1-3      |
+
 # Android
 ## Required Skill: Strength 13
 HD d8
