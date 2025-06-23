@@ -1,17 +1,5 @@
 These are all the current playable classes you can choose from. Some are B/X original, with minor changes, while others are newly added and created for this setting. 
 
-# Blood Knight
-## Required Skill: Strength 13
-HD d8 
-
-Knights of a kingdom lost to time, pushing forward out of pure spite and hatred.
-
-### Blood Boil
-As a action you can roll a scaling HD roll (starting at d6) to do the same amount of damage to your target and to yourself on your next turn. 
-
-### Growing Rage
-At level 15 you gain +2 on damage rolls when your current HP is 1/4 of your total HP
-
 # Clerics
 ## Required Skill: Wisdom 13
 HD d6
@@ -34,6 +22,25 @@ Magic-Users can use spells above what they can currently cast for a increaseing 
 | 2                 | 1d6      |
 | 3                 | 1d8      |
 
+# Dwarves
+## Required Skill: Strength 13
+HD d8
+
+#### Blood Condition
+HD roll to reroll saving throws with disadvantage
+
+### Infravision
+Dwarves have the ability to see in the dark with infravision up to 60’
+
+
+# Elves
+## Required Skill: Strength and Intelligence 13
+HD d6
+
+### Infravision
+Elves have the ability to see in the dark with infravision up to 60’
+
+
 # Fighter 
 ## Required Skill: Strength 13
 HD d8 
@@ -43,6 +50,8 @@ Using a HD roll (starting at d4) you can increase the amount of attacks on your 
 
 ### Multiple Hits
 Starting at level 15 you gain 1 extra attack per 5 levels (no more than 4) 
+
+
 
 # Magic-user
 ## Required Skill: Strength 13
@@ -56,6 +65,8 @@ Magic-Users can use spells above what they can currently cast for a increaseing 
 | 1                 | 1d4      |
 | 2                 | 1d6      |
 | 3                 | 1d8      |
+
+
 
 # Paladin
 ## Required Skill: Wisdom 13
@@ -75,6 +86,8 @@ Paladins have a -5ft to movement when in combat
 ## Generocity (OPTIONAL)
 10% of Gold gained is donated to helping the town
 
+
+
 # Thieves
 ## Required Skill: Dexterity 13
 HD d4
@@ -88,6 +101,10 @@ HD roll for rerolling any thief related checks with disadvantage
 | 2     | 20%   | 15%               | 25%          | 25%           | 88%   | 15%             | 1-2      |
 | 3     | 25%   | 20%               | 30%          | 30%           | 89%   | 20%             | 1-3      |
 
+
+# New Classes
+
+
 # Android
 ## Required Skill: Strength 13
 HD d8
@@ -98,22 +115,30 @@ Androids can use Magic Missle at level 1 once per day. They must wait one additi
 ### Unbreaking Will
 Stay Standing when pushed passed 0 HP. Androids dont go prone when in the Dying State
 
-# Dwarves
+
+# Blood Knight
 ## Required Skill: Strength 13
-HD d8
+HD d8 
 
-#### Blood Condition
-HD roll to reroll saving throws with disadvantage
+Knights of a kingdom lost to time, pushing forward out of pure spite and hatred.
 
-### Infravision
-Dwarves have the ability to see in the dark with infravision up to 60’
+### Blood Boil
+As a action you can roll a scaling HD roll (starting at d6) to do the same amount of damage to your target and to yourself on your next turn. 
 
-# Elves
-## Required Skill: Strength and Intelligence 13
-HD d6
+### Growing Rage
+At level 15 you gain +2 on damage rolls when your current HP is 1/4 of your total HP
 
-### Infravision
-Dwarves have the ability to see in the dark with infravision up to 60’
+
+# Doppelganger
+## Required Skill: Charisma 13
+HD d4
+
+### Disguise
+Can use disguised self once per day for 5 turns
+
+### Happy Birthday! (Surprise Attack)
+Gains advantage of surprise attacks (+1)
+
 
 # Gnoll
 ## Required Skill: Strength 13
@@ -127,15 +152,6 @@ Using HD 7d4 you can expand this to 10ft
 ### Bite
 On your turn you gain an additional attack (1d4)
 
-# Doppelganger
-## Required Skill: Charisma 13
-HD d4
-
-### Disguise
-Can use disguised self once per day for 5 turns
-
-### Happy Birthday! (Surprise Attack)
-Gains advantage of surprise attacks (+1)
 
 # Goblin
 ## Required Skill: Dexterity 13
@@ -155,6 +171,15 @@ HD d6
 #### Blood Condition
 HD roll to reroll saving throws with disadvantage
 
+
+# Kenku
+## Required Skill: Dexterity 13
+HD d6
+
+### Flight
+Kenku can fly 10ft once per day
+
+
 # Orcs
 ## Required Skill: Strength and Constitution 13
 HD d8
@@ -165,12 +190,6 @@ Orcs have the ability to see in the dark with infravision up to 60’
 ### Sun Burn
 When standing in sunlight, Orcs take a d6 of damage
 
-# Kenku
-## Required Skill: Dexterity 13
-HD d6
-
-### Flight
-Kenku can fly 10ft once per day
 
 # Lycanthropy
 ## Required Skill: Strength or Constitution 13
@@ -179,6 +198,7 @@ HD d8
 ### Transform
 
 Lycanthropy can transform as an action, losing their armor due to it getting in the way of the transformation (defaulting to 9 AC). When in this form, damage is by 1/4 from all sources except for magic weapons which deal full damage. Damage deal a +1
+
 
 # Vampire
 ## Required Skill: Charisma 13
