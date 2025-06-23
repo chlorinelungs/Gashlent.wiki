@@ -1,6 +1,7 @@
 These are all the current playable classes you can choose from. Some are B/X original, with minor changes, while others are newly added and created for this setting. 
 
 # Blood Knight
+## Required Skill: Strength 13
 HD d8 
 
 Knights of a kingdom lost to time, pushing forward out of pure spite and hatred.
@@ -12,7 +13,7 @@ As a action you can roll a scaling HD roll (starting at d6) to do the same amoun
 At level 15 you gain +2 on damage rolls when your current HP is 1/4 of your total HP
 
 # Clerics
-
+## Required Skill: Wisdom 13
 HD d6
 
 ### Force Undead
@@ -28,6 +29,7 @@ Magic-Users can use spells above what they can currently cast for a increaseing 
 | 3                 | 1d8      |
 
 # Fighter 
+## Required Skill: Strength 13
 HD d8 
 
 ### Bloody Strike
@@ -37,7 +39,7 @@ Using a HD roll (starting at d4) you can increase the amount of attacks on your 
 Starting at level 15 you gain 1 extra attack per 5 levels (no more than 4) 
 
 # Magic-user
-
+## Required Skill: Strength 13
 HD d4
 
 ### Strained Magic
@@ -50,7 +52,7 @@ Magic-Users can use spells above what they can currently cast for a increaseing 
 | 3                 | 1d8      |
 
 # Paladin
-
+## Required Skill: Wisdom 13
 HD d10
 
 ## Oath
@@ -68,13 +70,14 @@ Paladins have a -5ft to movement when in combat
 10% of Gold gained is donated to helping the town
 
 # Thieves
-
+## Required Skill: Dexterity 13
 HD d4
 
 ### Bloody hands
 HD roll for rerolling any thief related checks with disadvantage
 
 # Android
+## Required Skill: Strength 13
 HD d8
 
 ### Finger Missles
@@ -84,6 +87,7 @@ Androids can use Magic Missle at level 1 once per day. They must wait one additi
 Stay Standing when pushed passed 0 HP. Androids dont go prone when in the Dying State
 
 # Dwarves
+## Required Skill: Strength 13
 HD d8
 
 #### Blood Condition
@@ -93,25 +97,26 @@ HD roll to reroll saving throws with disadvantage
 Dwarves have the ability to see in the dark with infravision up to 60’
 
 # Elves
+## Required Skill: Strength and Intelligence 13
 HD d6
 
 ### Infravision
 Dwarves have the ability to see in the dark with infravision up to 60’
 
 # Gnoll
-
+## Required Skill: Strength 13
 HD d6
 
 ### Leadership
 At level 7 Players in a 5ft radius of you gain advantage on attack rolls
-#### Sacrifces
+#### Sacrifices
 Using HD 7d4 you can expand this to 10ft
 
 ### Bite
 On your turn you gain an additional attack (1d4)
 
-# Doppleganger
-
+# Doppelganger
+## Required Skill: Charisma 13
 HD d4
 
 ### Disguise
@@ -121,7 +126,7 @@ Can use disguised self once per day for 5 turns
 Gains advantage of surprise attacks (+1)
 
 # Goblin
-
+## Required Skill: Dexterity 13
 HD d4
 
 ### Lockpicker
@@ -132,12 +137,14 @@ On your turn you gain an additional attack (1d4)
 
 
 # Halfings
+## Required Skill: Strength or Dexterity 13
 HD d6
 
 #### Blood Condition
 HD roll to reroll saving throws with disadvantage
 
 # Orcs
+## Required Skill: Strength and Constitution 13
 HD d8
 
 ### Infravision
@@ -147,12 +154,14 @@ Orcs have the ability to see in the dark with infravision up to 60’
 When standing in sunlight, Orcs take a d6 of damage
 
 # Kenku
+## Required Skill: Dexterity 13
 HD d6
 
 ### Flight
 Kenku can fly 10ft once per day
 
 # Lycanthropy
+## Required Skill: Strength or Constitution 13
 HD d8
 
 ### Transform
@@ -160,6 +169,7 @@ HD d8
 Lycanthropy can transform as an action, losing their armor due to it getting in the way of the transformation (defaulting to 9 AC). When in this form, damage is by 1/4 from all sources except for magic weapons which deal full damage. Damage deal a +1
 
 # Vampire
+## Required Skill: Charisma 13
 HD d6
 
 ### Blood Sucker
