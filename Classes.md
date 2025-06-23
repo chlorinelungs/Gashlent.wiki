@@ -4,11 +4,11 @@ These are all the current playable classes you can choose from. Some are B/X ori
 ## Required Skill: Wisdom 13
 HD d6
 
-| Level | Skeletons | Zombies | Ghouls | Wights | Wraiths | 
-|-------|-----------| --------|--------|--------|---------|
-| 1     | 15%       | 10%     | 20%    | 20%    |         |
-| 2     | 20%       | 15%     | 25%    |        |         |
-| 3     | 25%       | 20%     | 30%    |        |         |
+| Level | Skeletons | Zombies | Ghouls | Wights       | Wraiths   | 
+|-------|-----------| --------|--------|--------------|-----------|
+| 1     | 7         | 9       | 11     | No Effect    | No Effect |
+| 2     | T         | 7       | 9      | 11           | No Effect |
+| 3     | T         | T       | 7      | 9            | 11        |
 
 ### Force Undead
 Gain advantage on next roll for increasing d6 HD rolls
