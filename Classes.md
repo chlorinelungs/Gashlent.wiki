@@ -4,6 +4,23 @@ These are all the new playable classes you can choose from.
 ## Required Skill: Strength 13
 HD d8
 
+| Level  | XP Required |
+| 1      | 0           |
+| 2      | 2,000       |
+| 3      | 4,000       |
+| 4      | 8,000       |
+| 5      | 16,000      |
+| 6      | 32,000      |
+| 7      | 64,000      |
+| 8      | 120,000     |
+| 9      | 240,000     |
+| 10     | 360,000     |
+| 11     | 480,000     |
+| 12     | 600,000     |
+| 13     | 720,000     |
+| 14     | 840,000     |
+
+
 ### Finger Missles
 Androids can use Magic Missle at level 1 once per day. They must wait one additional turn before this affect takes place
 
@@ -15,6 +32,22 @@ Stay Standing when pushed passed 0 HP. Androids dont go prone when in the Dying 
 ## Required Skill: Strength 13
 HD d8 
 
+| Level  | XP Required |
+| 1      | 0           |
+| 2      | 2,000       |
+| 3      | 4,000       |
+| 4      | 8,000       |
+| 5      | 16,000      |
+| 6      | 32,000      |
+| 7      | 64,000      |
+| 8      | 120,000     |
+| 9      | 240,000     |
+| 10     | 360,000     |
+| 11     | 480,000     |
+| 12     | 600,000     |
+| 13     | 720,000     |
+| 14     | 840,000     |
+
 Knights of a kingdom lost to time, pushing forward out of pure spite and hatred.
 
 ### Blood Boil
@@ -25,8 +58,26 @@ At level 15 you gain +2 on damage rolls when your current HP is 1/4 of your tota
 
 
 # Doppelganger
+
 ## Required Skill: Charisma 13
 HD d4
+
+
+| Level  | XP Required |
+| 1      | 0           |
+| 2      | 1,200       |
+| 3      | 2,400       |
+| 4      | 4,800       |
+| 5      | 9,600       |
+| 6      | 20,000      |
+| 7      | 40,000      |
+| 8      | 80,000      |
+| 9      | 160,000     |
+| 10     | 280,000     |
+| 11     | 400,000     |
+| 12     | 520,000     |
+| 13     | 640,000     |
+| 14     | 760,000     |
 
 ### Disguise
 Can use disguised self once per day for 5 turns
@@ -36,8 +87,25 @@ Gains advantage of surprise attacks (+1)
 
 
 # Gnoll
+
 ## Required Skill: Strength 13
 HD d6
+
+| Level  | XP Required |
+| 1      | 0           |
+| 2      | 2,000       |
+| 3      | 4,000       |
+| 4      | 8,000       |
+| 5      | 16,000      |
+| 6      | 32,000      |
+| 7      | 64,000      |
+| 8      | 120,000     |
+| 9      | 240,000     |
+| 10     | 360,000     |
+| 11     | 480,000     |
+| 12     | 600,000     |
+| 13     | 720,000     |
+| 14     | 840,000     |
 
 ### Leadership
 At level 7 Players in a 5ft radius of you gain advantage on attack rolls
@@ -49,8 +117,26 @@ On your turn you gain an additional attack (1d4)
 
 
 # Goblin
+
 ## Required Skill: Dexterity 13
 HD d4
+
+
+| Level  | XP Required |
+| 1      | 0           |
+| 2      | 1,200       |
+| 3      | 2,400       |
+| 4      | 4,800       |
+| 5      | 9,600       |
+| 6      | 20,000      |
+| 7      | 40,000      |
+| 8      | 80,000      |
+| 9      | 160,000     |
+| 10     | 280,000     |
+| 11     | 400,000     |
+| 12     | 520,000     |
+| 13     | 640,000     |
+| 14     | 760,000     |
 
 ### Lockpicker
 Goblins have a better time picking locks than other creatures (Rolls on lock picking is +1)
@@ -59,23 +145,37 @@ Goblins have a better time picking locks than other creatures (Rolls on lock pic
 On your turn you gain an additional attack (1d4)
 
 
-# Halfings
-## Required Skill: Strength or Dexterity 13
-HD d6
-
-#### Blood Condition
-HD roll to reroll saving throws with disadvantage
-
-
 # Kenku
+
 ## Required Skill: Dexterity 13
 HD d6
+
+
+| Level  | XP Required |
+| 1      | 0           |
+| 2      | 1,200       |
+| 3      | 2,400       |
+| 4      | 4,800       |
+| 5      | 9,600       |
+| 6      | 20,000      |
+| 7      | 40,000      |
+| 8      | 80,000      |
+| 9      | 160,000     |
+| 10     | 280,000     |
+| 11     | 400,000     |
+| 12     | 520,000     |
+| 13     | 640,000     |
+| 14     | 760,000     |
+
 
 ### Flight
 Kenku can fly 10ft once per day
 
 
 # Orcs
+
+
+
 ## Required Skill: Strength and Constitution 13
 HD d8
 
@@ -87,8 +187,26 @@ When standing in sunlight, Orcs take a d6 of damage
 
 
 # Lycanthropy
+
 ## Required Skill: Strength or Constitution 13
 HD d8
+
+
+| Level  | XP Required |
+| 1      | 0           |
+| 2      | 1,200       |
+| 3      | 2,400       |
+| 4      | 4,800       |
+| 5      | 9,600       |
+| 6      | 20,000      |
+| 7      | 40,000      |
+| 8      | 80,000      |
+| 9      | 160,000     |
+| 10     | 280,000     |
+| 11     | 400,000     |
+| 12     | 520,000     |
+| 13     | 640,000     |
+| 14     | 760,000     |
 
 ### Transform
 
@@ -96,8 +214,26 @@ Lycanthropy can transform as an action, losing their armor due to it getting in 
 
 
 # Vampire
+
 ## Required Skill: Charisma 13
 HD d6
+
+
+| Level  | XP Required |
+| 1      | 0           |
+| 2      | 1,200       |
+| 3      | 2,400       |
+| 4      | 4,800       |
+| 5      | 9,600       |
+| 6      | 20,000      |
+| 7      | 40,000      |
+| 8      | 80,000      |
+| 9      | 160,000     |
+| 10     | 280,000     |
+| 11     | 400,000     |
+| 12     | 520,000     |
+| 13     | 640,000     |
+| 14     | 760,000     |
 
 ### Blood Sucker
 When in 5ft of a Creature, It can steal 1d4 HP when using a attack roll
