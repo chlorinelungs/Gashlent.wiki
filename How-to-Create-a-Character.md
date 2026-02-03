@@ -1,21 +1,3 @@
-# Setup
-
-Using the character sheets in the Resources tab, click on the hyper link to download your character sheet!
-
-## Choose Your Class
-
-After donwloading the zip file, select your class as a base character sheet
-
-### Fighters/ETC
-
-Use the "fighters-dwarf-halfling.pdf"
-
-### Magic-Users
-Use the "magic-user-elf.pdf"
-
-### Clerics/Thieves
-These have their own dedicated pdfs in the same zip folder
-
 ## Roll Stats & Hit Dice
 
 Using 3d6, roll for 6 stats for each ability score.
