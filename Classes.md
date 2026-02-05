@@ -78,7 +78,6 @@ HD d8
 | 13     | 720,000     |
 | 14     | 840,000     |
 
-Knights of a kingdom lost to time, pushing forward out of pure spite and hatred.
 
 ### Blood Boil
 As a action you can roll a scaling HD roll (starting at d6) to do the same amount of damage to your target and to yourself on your next turn. 
