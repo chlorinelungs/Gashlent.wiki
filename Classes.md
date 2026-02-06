@@ -176,6 +176,33 @@ Goblins have a better time picking locks than other creatures (Rolls on lock pic
 ### Bite
 On your turn you gain an additional attack (1d4)
 
+Gelfling
+
+# Goblin
+
+## Required Skill: Dexterity 13
+HD d4
+
+
+| Level  | XP Required |
+|--------|-------------|
+| 1      | 0           |
+| 2      | 1,200       |
+| 3      | 2,400       |
+| 4      | 4,800       |
+| 5      | 9,600       |
+| 6      | 20,000      |
+| 7      | 40,000      |
+| 8      | 80,000      |
+| 9      | 160,000     |
+| 10     | 280,000     |
+| 11     | 400,000     |
+| 12     | 520,000     |
+| 13     | 640,000     |
+| 14     | 760,000     |
+
+### Lockpicker
+Goblins have a better time picking locks than other creatures (Rolls on lock picking is +1)
 
 # Kenku
 
