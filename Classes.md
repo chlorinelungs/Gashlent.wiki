@@ -202,7 +202,9 @@ HD d4
 | 14     | 760,000     |
 
 ### Lockpicker
-Goblins have a better time picking locks than other creatures (Rolls on lock picking is +1)
+Gelflings have a better time picking locks than other creatures (Rolls on lock picking is +1)
+### Gardner
+Gelflings have a proficiency in foliage, herbs gathered and used have a +1 use
 
 # Kenku
 
