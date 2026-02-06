@@ -1,33 +1,5 @@
 These are all the new playable classes you can choose from.
 
-# Android
-## Required Skill: Strength 13
-HD d8
-
-| Level  | XP Required |
-|--------|-------------|
-| 1      | 0           |
-| 2      | 2,000       |
-| 3      | 4,000       |
-| 4      | 8,000       |
-| 5      | 16,000      |
-| 6      | 32,000      |
-| 7      | 64,000      |
-| 8      | 120,000     |
-| 9      | 240,000     |
-| 10     | 360,000     |
-| 11     | 480,000     |
-| 12     | 600,000     |
-| 13     | 720,000     |
-| 14     | 840,000     |
-
-
-### Finger Missles
-Androids can use Magic Missle at level 1 once per day. They must wait one additional turn before this affect takes place
-
-### Unbreaking Will
-Stay Standing when pushed passed 0 HP. Androids dont go prone when in the Dying State
-
 # Amalgamation
 
 ## Required Skill: Charisma 13
@@ -56,6 +28,36 @@ On your turn you gain an additional attack (1d4)
 
 ### Happy Birthday! (Surprise Attack)
 Gains advantage of surprise attacks (+1)
+
+
+# Android
+## Required Skill: Strength 13
+HD d8
+
+| Level  | XP Required |
+|--------|-------------|
+| 1      | 0           |
+| 2      | 2,000       |
+| 3      | 4,000       |
+| 4      | 8,000       |
+| 5      | 16,000      |
+| 6      | 32,000      |
+| 7      | 64,000      |
+| 8      | 120,000     |
+| 9      | 240,000     |
+| 10     | 360,000     |
+| 11     | 480,000     |
+| 12     | 600,000     |
+| 13     | 720,000     |
+| 14     | 840,000     |
+
+
+### Finger Missles
+Androids can use Magic Missle at level 1 once per day. They must wait one additional turn before this affect takes place
+
+### Unbreaking Will
+Stay Standing when pushed passed 0 HP. Androids dont go prone when in the Dying State
+
 
 # Blood Knight
 ## Required Skill: Strength 13
