@@ -176,9 +176,9 @@ Goblins have a better time picking locks than other creatures (Rolls on lock pic
 ### Bite
 On your turn you gain an additional attack (1d4)
 
-Gelfling
 
-# Goblin
+
+# Gelfling
 
 ## Required Skill: Dexterity 13
 HD d4
