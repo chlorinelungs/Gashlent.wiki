@@ -84,7 +84,7 @@ HD d8
 As a action you can roll a scaling HD roll (starting at d6) to do the same amount of damage to your target and to yourself on your next turn. 
 
 ### Growing Rage
-At level 15 you gain +2 on damage rolls when your current HP is 1/4 of your total HP
+At level 7 you gain +2 on damage rolls when your current HP is 1/4 of your total HP
 
 
 # Doppelganger
