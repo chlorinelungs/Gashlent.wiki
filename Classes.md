@@ -2,7 +2,7 @@ These are all the new playable classes you can choose from.
 
 # Amalgamation
 
-## Required Skill: Charisma 13
+## Required Skill: Strength 13
 HD d4
 
 
