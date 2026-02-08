@@ -152,7 +152,7 @@ On your turn you gain an additional attack (1d4)
 HD d4
 
 
-|| Level  | XP Required | HD      | THAC0   | D   | W  | P  | B  | S |
+| Level  | XP Required | HD      | THAC0   | D   | W  | P  | B  | S |
 |--------|-------------|---------|---------|-----|----|----|----|----|
 | 1      | 0           | 1d4     | 19 [0]  | 13  | 14 | 13 | 16 | 15 |
 | 2      | 1,200       | 2d4     | 19 [0]  | 13  | 14 | 13 | 16 | 15 |
@@ -168,6 +168,7 @@ HD d4
 | 12     | 520,000     | *9d4+6  | 14 [+5] | 10  | 11 | 9  | 12 | 10 |
 | 13     | 640,000     | *9d4+8  | 12 [+7] | 10  | 11 | 9  | 12 | 10 | 
 | 14     | 760,000     | *9d4+10 | 12 [+7] | 8   | 8  | 7  | 10 | 8  |
+
 ### Lockpicker
 Goblins have a better time picking locks than other creatures (Rolls on lock picking is +1)
 
