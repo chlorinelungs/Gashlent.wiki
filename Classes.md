@@ -122,8 +122,8 @@ Gains advantage of surprise attacks (+1)
 ## Required Skill: Strength 13
 HD d6
 
-| Level  | XP Required | THAC0   | D  | W  | P  | B  | S  |
-|--------|-------------|---------|----|---|---|---|---|
+| Level  | XP Required | THAC0   | D  |
+|--------|-------------|---------|----|
 | 1      | 0           | 19 [0]  | 12 | 
 | 2      | 2,000       | 19 [0]  | 12 |
 | 3      | 4,000       | 19 [0]  | 12 |
